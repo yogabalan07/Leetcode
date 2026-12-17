@@ -14,6 +14,7 @@
 | [0141-linked-list-cycle](https://github.com/yogabalan07/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/yogabalan07/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/yogabalan07/Leetcode/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/yogabalan07/Leetcode/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/yogabalan07/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/yogabalan07/Leetcode/tree/master/0242-valid-anagram) |
 ## Counting
 |  |
 | ------- |
@@ -63,4 +65,8 @@
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/yogabalan07/Leetcode/tree/master/0191-number-of-1-bits) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/yogabalan07/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
