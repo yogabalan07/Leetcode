@@ -36,6 +36,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/yogabalan07/Leetcode/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/yogabalan07/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Sorting
 |  |
 | ------- |
@@ -58,4 +59,8 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/yogabalan07/Leetcode/tree/master/0206-reverse-linked-list) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/yogabalan07/Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
